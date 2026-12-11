@@ -14,7 +14,7 @@ Do not turn “Common Forms apply” into “attach both forms for everyone.” 
 | JIT | Submit only when NIH specifically requests JIT information. Use the person-level fields for the applicable biosketch, CPOS, and foreign supporting documentation. |
 | Annual RPPR | Use Section D person-level fields when a participant’s role or support status triggers an attachment. Check the MFTRP evidence rules below. |
 | Final / Interim RPPR | Follow the final/interim instructions below; the annual participant-change attachment matrix does not apply. |
-| Prior Approval | Use the eRA Commons Prior Approval Module and follow the specific request type. A Change of PD/PI request has defined person-level biosketch and CPOS requirements. |
+| Prior Approval | Use the eRA Commons Prior Approval Module and follow the specific request type. The named Change of PD/PI request type has person-level biosketch and CPOS requirements. |
 
 ## Application
 
@@ -36,7 +36,7 @@ Keep each SciENcv Common Form unmodified. When required for a reported foreign a
 
 ## Annual RPPR Section D: participant changes
 
-Use this decision matrix with the current RPPR instructions:
+This matrix summarizes the usual annual RPPR attachment rules. Follow the supplemental instructions for your award type when they add to or replace the standard instructions. [NIH RPPR Instruction Guide, Chapter 7](https://grants.nih.gov/sites/default/files/rppr_instruction_guide.pdf#page=136).
 
 | Participant condition | Biosketch | CPOS | Foreign supporting documentation |
 |---|---:|---:|---:|
@@ -46,6 +46,8 @@ Use this decision matrix with the current RPPR instructions:
 | New training faculty member reported in a Training RPPR | Required | Required | If applicable |
 
 The last row is a narrow Training RPPR reporting rule. It does not convert all program directors, training faculty, or people involved in training-grant oversight into routine CPOS submitters.
+
+For an annual Fellowship RPPR, Section D.1 covers only the fellow and any new sponsor. If the fellow's active support changed, upload an updated CPOS and any required supporting documents. If the sponsor changed, add the new sponsor as an OSC and upload their combined biosketch. [NIH RPPR Instruction Guide, Section 7.2](https://grants.nih.gov/sites/default/files/rppr_instruction_guide.pdf#page=140).
 
 For a new senior/key person whose biosketch was already provided, check with your Signing Official before reusing or omitting the attachment. The RPPR guide shows a required upload for new senior/key personnel, while NIH’s FAQ limits that requirement to people for whom a biosketch has yet to be provided. The guide also specifies a biosketch for new OSCs. [NIH RPPR Instruction Guide, Section D.1](https://grants.nih.gov/sites/default/files/rppr_instruction_guide.pdf), [FAQ 57968](https://grants.nih.gov/faqs#/common-forms-biographical-sketch-current-pending-support.htm?anchor=57968).
 
@@ -63,12 +65,14 @@ All Prior Approval requests for NIH grants and cooperative agreements must be ma
 
 ### Change of PD/PI
 
-For the eRA Change of PD/PI request:
+For a PD/PI change on a multi-component or multi-project award, select **Prior Approval – Other Request**. [NIH Guide Notice NOT-OD-26-026](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-026.html).
 
-- only an SO can initiate and submit the request;
-- proposed PD/PI effort may not be zero;
-- attach one certified biosketch and one certified CPOS PDF for each proposed PD/PI; and
-- add foreign supporting documentation separately when applicable.
+For awards eligible for the named **Change of PD/PI** request type, use the person-level fields in eRA.
+
+- Have the SO initiate and submit the request.
+- Enter nonzero effort for each proposed PD/PI.
+- Attach one certified biosketch and one certified CPOS PDF for each proposed PD/PI.
+- Add foreign supporting documentation separately when applicable.
 
 Other Prior Approval request types can have different fields and evidence. Follow the specific module, Notice of Award, NOFO, and current NIH instructions. When an Other Request adds senior/key personnel, provide applicable current biosketch and CPOS Common Forms as supporting documents.
 

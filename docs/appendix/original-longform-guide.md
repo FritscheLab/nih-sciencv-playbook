@@ -62,7 +62,7 @@ NIH expects these documents to be produced through the SciENcv workflow rather t
 | Application | Attach the combined Biosketch Common Form and NIH Supplement for every individual listed on the R&R Senior/Key Person Profile, including senior/key personnel and Other Significant Contributors. Attach CPOS only when the NOFO or Application Guide requires it for that person and mechanism. |
 | JIT | Submit information only when NIH requests it. Use the separate person-level fields for each applicable biosketch, CPOS, and foreign supporting document. The PD/PI may upload and save; only a Signing Official submits JIT. |
 | RPPR | Use the [submission lifecycle guidance]({{ site.baseurl }}{% link other-support/lifecycle-submission.md %}) for Section D attachments by report type. For MFTRP, check the [certification guidance]({{ site.baseurl }}{% link policy/research-security-certifications.md %}) for when to provide a separate Section G.1 statement. |
-| Prior Approval | Use the eRA Commons Prior Approval Module and follow the selected request type. A Change of PD/PI requires a biosketch and CPOS for each proposed PD/PI. |
+| Prior Approval | Use the eRA Commons Prior Approval Module and follow the [instructions for the request type]({{ site.baseurl }}{% link other-support/lifecycle-submission.md %}#prior-approval). |
 
 NIH's current Common Forms FAQs explicitly confirm the application biosketch population, including Other Significant Contributors.
 
@@ -310,7 +310,7 @@ For **Just-in-Time (JIT)**:
 - the PD/PI may upload and save JIT information, but JIT authority cannot be delegated; and
 - only a Signing Official (SO) can submit JIT information to NIH.
 
-For **annual RPPR Section D**, use the person's role and support status to determine the attachments:
+For **annual RPPR Section D**, check the [award-specific instructions]({{ site.baseurl }}{% link other-support/lifecycle-submission.md %}#annual-rppr-section-d-participant-changes) before using the standard attachment matrix below.
 
 | Participant condition | Biosketch Common Form + NIH Supplement | CPOS | Foreign supporting documentation |
 | --- | --- | --- | --- |
@@ -323,7 +323,7 @@ The last row applies to **new training faculty** in a Training RPPR. The RPPR in
 
 For final/interim reports and effort thresholds, use the [submission lifecycle guidance]({{ site.baseurl }}{% link other-support/lifecycle-submission.md %}); do not apply the annual participant-change matrix to every RPPR type.
 
-For **Prior Approval**, distinguish the general submission rule from request-specific attachments. Under [NOT-OD-26-026](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-026.html), all Prior Approval requests for NIH grant and cooperative-agreement awards use the **eRA Commons Prior Approval Module** and must be initiated and submitted by a recipient Signing Official. The evidence depends on the request type. For a **Change of PD/PI**, the proposed PD/PI's effort may not be zero; each proposed PD/PI needs one certified biosketch and one certified CPOS; and applicable foreign supporting documentation is uploaded separately.
+For **Prior Approval**, distinguish the general submission rule from request-specific attachments. Under [NOT-OD-26-026](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-026.html), all Prior Approval requests for NIH grant and cooperative-agreement awards use the **eRA Commons Prior Approval Module** and must be initiated and submitted by a recipient Signing Official. For a PD/PI change on a multi-component or multi-project award, select **Prior Approval – Other Request**. In the designated **Change of PD/PI** request, proposed PD/PI effort must be greater than zero. Attach one certified biosketch and one certified CPOS for each proposed PD/PI, plus any applicable foreign supporting documentation in the separate field.
 
 ### 5.4 What the CPOS Common Form is for
 

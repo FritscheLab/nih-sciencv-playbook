@@ -70,7 +70,12 @@ flow = Table(
     [[
         Paragraph("<b>1) Check tool approval</b><br/><font color='#555555'>Follow your institution's policy</font>", styles["Body"]),
         Paragraph("<b>2) Prepare inputs</b><br/><font color='#555555'>Other Support + changes</font>", styles["Body"]),
-        Paragraph("<b>3) Run the prompt</b><br/><font color='#555555'>Provide cleared source data</font>", styles["Body"]),
+        Paragraph(
+            '<link href="https://fritschelab.org/nih-sciencv-playbook/other-support/xml-upload/ai-prompt.html#copypaste-prompt" color="#0B3D91">'
+            '<b><u>3) Run the prompt</u></b></link><br/>'
+            "<font color='#555555'>Provide cleared source data</font>",
+            styles["Body"],
+        ),
         Paragraph("<b>4) Save as .xml</b><br/><font color='#555555'>Use a plain-text editor</font>", styles["Body"]),
     ],
      [

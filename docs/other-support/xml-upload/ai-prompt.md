@@ -8,6 +8,8 @@ nav_order: 2
 
 This is a copy/paste prompt you can use with Gemini, ChatGPT, or other LLMs to generate a **SciENcv CPOS XML upload file** from messy source material.
 
+Download the [XML cheat sheet (PDF)]({{ site.baseurl }}{% link assets/SciENcv_XML_Accelerator_GenAI_Cheat_Sheet_v2_3pages.pdf %}) for the steps from preparing source records through SciENcv certification.
+
 {: .warning }
 > This prompt is for drafting only. Use only institution-approved external AI tools, avoid sensitive or personal data, and assume inputs may be retained by the vendor. Always validate the output with a human and your institutional policies before upload.
 

@@ -9,6 +9,12 @@ nav_order: 13
 
 - Upcoming changes will be listed here.
 
+## v1.12 (December 11, 2026)
+
+- Directed PD/PI changes on multi-component and multi-project awards to Prior Approval - Other Request in eRA Commons.
+- Clarified when to use award-specific annual RPPR attachment instructions, with an example for fellowships.
+- Linked the CPOS XML cheat sheet and the generator prompt in both directions.
+
 ## v1.11 (November 19, 2026)
 
 - Clarified that named individuals must certify their own forms and that staff must use delegated access without sharing login credentials.

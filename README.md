@@ -5,7 +5,7 @@ A GitHub Pages guide for **PIs, co-investigators, staff, and research administra
 - **Biographical Sketch Common Form + NIH Biographical Sketch Supplement**
 - **Current and Pending (Other) Support (CPOS) Common Form**
 
-Read the [published playbook](https://fritschelab.github.io/nih-sciencv-playbook/) or the [v1.11 release notes](docs/changelog.md#v111-november-19-2026).
+Read the [published playbook](https://fritschelab.github.io/nih-sciencv-playbook/) or the [v1.12 release notes](docs/changelog.md#v112-december-11-2026).
 
 > **Certification:** The person named on each form must sign in and certify their own SciENcv PDF. Staff can use delegated access to prepare forms. See the [submission lifecycle](docs/other-support/lifecycle-submission.md) for attachment requirements.
 
